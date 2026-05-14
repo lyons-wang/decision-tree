@@ -1,0 +1,7 @@
+Size,Diet,Likes to be outside,Outcome
+Large,Carnivore,Yes,Wild
+Small,Carnivore,No,Domestic
+Small,Herbivore,No,Domestic
+Large,Herbivore,Yes,Domestic
+Small,Herbivore,Yes,Wild
+Large,Omnivore,Yes,Wild
